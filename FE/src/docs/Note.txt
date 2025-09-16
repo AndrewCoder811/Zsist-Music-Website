@@ -1,0 +1,33 @@
+* Cài thư viện React-Icons: npm install react-icons
+
+* Cài thư viện SweetAlert2: npm install sweetalert2
+
+
+
+
+24/7 note
+
++) Thêm logo của web vào giữa header
+
++) Clean lại code chỗ modal, dung UI của antd
+
++) 
+
+
+
+
+31 / 7 / 2025
+
+	1. clean code - hiểu style trong file của WelcomeModal.css ; HeaderSection.css
+
+	2. sửa phần hiển thị khi thông báo đăng nhập thành công (thay alert thành ... )
+
+	3. logo 'mespeace' cho web
+
+	4. fix UI cho Iphone - responsive
+
+	5.
+
+
+
+

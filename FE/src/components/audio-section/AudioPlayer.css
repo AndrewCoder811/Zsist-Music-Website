@@ -1,0 +1,210 @@
+/* Wrapper chính */
+.audio-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* Container chính */
+.audioSection-container {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 60%;
+  height: 65px;
+  margin: 0 auto;
+  padding: 5px 8px;
+  background: whitesmoke;
+  box-shadow: 0 4px 12px rgba(212, 155, 155, 0.05);
+  transition: width 0.3s ease-in-out, max-width 0.3s ease-in-out;
+  overflow: hidden;
+  border: 3px solid white;
+  /*   border: 3px solid gray;
+ */
+  border-radius: 0px;
+}
+
+.audioSection-container.collapsed {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  max-width: 300px;
+  padding: 10px 40px;
+  background: white;
+  border: 2.5px solid whitesmoke;
+}
+/* Ẩn collapse-icon khi collapsed */
+.audioSection-container.collapsed .audioSection-left,
+.audioSection-container.collapsed .audioSection-right,
+.audioSection-container.collapsed .cover-wrapper {
+  display: none;
+}
+
+/* Làm .audioSection-left căn giữa khi collapse */
+.audioSection-container.collapsed .audioSection-left {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Setup vị trí của các component sau khi collapse */
+.audioSection-container.collapsed .cover-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* collapse-icon sau khi collapse */
+.audioSection-container.collapsed .collapse-icon {
+  width: 100%;
+  height: 100%;
+  left: 0px;
+  top: 0px;
+  background: darkgrey;
+  transform: none;
+}
+
+/* Collapse icon */
+.collapse-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 65px;
+  height: 100px;
+  left: 10px;
+  top: 50%;
+  transform: translate(-12px, -50%);
+  background: darkgray;
+  border-radius: 0px;
+  padding: 4px;
+  cursor: pointer;
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  z-index: 10;
+}
+.collapse-icon:hover {
+  opacity: 1;
+}
+/* đoạn này giúp khi hover vào coverart hiện ra collapse-icon */
+.cover-wrapper:hover ~ .collapse-icon,
+.collapse-icon:hover {
+  opacity: 1;
+}
+
+/* cover-art + info */
+.audioSection-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 160px;
+}
+
+.cover-wrapper {
+  width: 55px;
+  height: 55px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.cover-art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid black;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.song-info {
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+  transition: opacity 0.3s ease;
+}
+/* Song info collapse: text trắng, căn giữa */
+.song-info.collapsed-info {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  font-family: sans-serif;
+}
+.song-info.collapsed-info .title,
+.song-info.collapsed-info .artist {
+  color: black;
+  font-size: 13px;
+  font-weight: 700;
+}
+.title,
+.artist {
+  font-size: 12px;
+  font-weight: 600;
+  color: black;
+}
+
+.artist {
+  justify-content: center;
+}
+
+/* Right section */
+.audioSection-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+  padding: 0 16px;
+  gap: 20px;
+  background: lightgray;
+  border-radius: 10px;
+  border: 1.5px solid #131313;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.05);
+}
+.time-info,
+.progress-wrapper,
+.controls {
+  display: flex;
+  align-items: center;
+}
+
+.time-info .timer {
+  width: 55px;
+  font-family: monospace;
+  font-size: 16px;
+  font-weight: 600;
+  color: black;
+}
+
+/* progress-wrapper */
+.progress-wrapper {
+  flex: 1;
+  margin: 0 5px;
+}
+
+/* progress-bar */
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #ddd;
+  accent-color: #000;
+  border-radius: 4px;
+}
+.control {
+  gap: 12px;
+}
+/* Volume + Play */
+.icon-btn {
+  color: #000;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.icon-btn:hover {
+  color: #0c598d8d;
+}

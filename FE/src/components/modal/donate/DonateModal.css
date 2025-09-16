@@ -1,0 +1,98 @@
+.donate-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px); /* hiệu ứng mờ nền */
+}
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  height: 100%;
+}
+.donate-modal {
+  background-color: #fff;
+  padding: 20px 24px 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+  position: relative;
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 0.3s ease-out;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-height: 600px; /* bạn có thể điều chỉnh chiều cao modal nếu muốn */
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.title {
+  margin-top: 0; /* sát đỉnh modal */
+  padding-top: 0;
+}
+.title h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #3880ad;
+}
+
+.first-message {
+  font-size: 15px;
+}
+
+.main-message {
+  font-size: 18px;
+  font-weight: 600;
+  color: green;
+}
+
+.end-message {
+  font-size: 15px;
+  font-weight: 500;
+  color: black;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  margin-top: auto;
+}
+.main-message {
+  margin: 16px 0;
+}
+.qr-image {
+  width: 280px; /* hoặc 150px, tuỳ theo mong muốn */
+  max-width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.close-button {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.close-button:hover {
+  color: red;
+}

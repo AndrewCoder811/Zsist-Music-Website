@@ -1,0 +1,105 @@
+/* WelcomeModal.css */
+
+/* login */
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.login input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.login button {
+  padding: 10px;
+  font-size: 16px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login button:hover {
+  background-color: darkgreen;
+}
+
+/* input-wrapper */
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 10px 10px 35px; /* khoảng cách 35px giữa text và icon */
+  font-size: 14px;
+  font-weight: 500;
+  border: 2px solid #169736;
+  border-radius: 12px;
+  outline: none; /* check */
+  box-sizing: border-box; /* check */
+}
+
+/* input-icon */
+.input-icon {
+  /* check */
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 15px;
+  pointer-events: none; /* icon không cản trở người dùng gõ */
+}
+
+.error-msg {
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* CHẶN toàn bộ tương tác phía sau */
+  pointer-events: auto; /* CHo phép phần tử nhận các sự kiện chuột - mouse event */
+}
+
+.popup-modal {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  font-family: sans-serif;
+  text-align: center;
+  box-shadow: 0 0 50px 60px rgba(83, 239, 130, 0.3);
+  border-radius: 20px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+}
